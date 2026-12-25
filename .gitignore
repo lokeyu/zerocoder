@@ -1,0 +1,36 @@
+# Окружения и зависимости
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Секреты и локальные настройки
+.env
+.env.*
+*.local
+secrets/
+private/
+
+# Курсовые материалы и исходники уроков (не публиковать)
+course-materials/
+_raw/
+_incoming/
+*.pdf
+*.html
+!**/index.html
+
+# Логи и временные файлы
+*.log
+logs/
+tmp/
+temp/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
